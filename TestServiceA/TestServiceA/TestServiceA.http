@@ -1,0 +1,6 @@
+@TestServiceA_HostAddress = http://localhost:5008
+
+GET {{TestServiceA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
